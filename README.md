@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Eunoia Health - Product Portfolio Website
 
-## Getting Started
+A modern, interactive product portfolio website built with **Next.js**, **React**, **Framer Motion**, and **Tailwind CSS**. Features a beautiful carousel-based product showcase with floating interactive symbols, animated modals, and responsive design.
 
-First, run the development server:
+## 🚀 Features
+
+### Landing Experience
+- **Featured Product Display**: One product prominently displayed in the center
+- **Dynamic Background Colors**: Background automatically matches each product's theme color
+- **Creative Typography**: Smooth animations and transitions for titles and descriptions
+- **Full-Screen Showcase**: Immersive full-height product display
+
+### Interactive Floating Symbols
+Three animated floating buttons around the product:
+- **Details Button (ℹ️)** - Shows product information in a modal
+- **Components Button (⚙️)** - Displays ingredients and components
+- **Order Button (🛒)** - Opens WhatsApp chat for ordering
+
+### Product Carousel
+- **Swipe Navigation**: Drag/swipe left/right on mobile
+- **Arrow Navigation**: Desktop arrow buttons for easy navigation
+- **Smooth Transitions**: Spring-based animations
+- **Pagination Dots**: Visual indicators with click-to-navigate
+- **Auto-Color Update**: Background updates with each product
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ installed
+- npm or yarn
+
+### Installation & Running
+
+1. **Navigate to project**:
+   ```bash
+   cd eunoia-health
+   ```
+
+2. **Install dependencies** (already done):
+   ```bash
+   npm install
+   ```
+
+3. **Start development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open browser**:
+   - Visit [http://localhost:3000](http://localhost:3000)
+
+## 🎯 Customization
+
+### Update Product Data
+Edit `lib/products.ts`:
+- Add/remove products
+- Update colors, names, descriptions, WhatsApp links
+
+### Customize Colors
+Edit `tailwind.config.ts`:
+- Add new color themes
+- Modify existing colors
+- Update gradient colors in components
+
+### Replace Product Images
+- Add images to `public/images/`
+- Update image paths in `lib/products.ts`
+- Supported formats: SVG, PNG, JPG
+
+## 📱 Features
+
+- **Responsive Design**: Mobile, tablet, desktop optimized
+- **Smooth Animations**: Framer Motion throughout
+- **Glassmorphism Modals**: Modern UI with backdrop blur
+- **Touch Gestures**: Swipe on mobile, arrow on desktop
+- **TypeScript**: Full type safety
+- **Image Optimization**: Next.js Image component
+- **Fast Performance**: Built-in optimizations
+
+## 📦 Tech Stack
+
+- Next.js 16.1.6
+- React with Hooks
+- Framer Motion
+- Tailwind CSS
+- TypeScript
+
+## 🛠️ Commands
 
 ```bash
+# Development
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Production build
+npm run build
+
+# Start production server
+npm start
+
+# Lint code
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Built with ❤️ using Next.js, React, Framer Motion, and Tailwind CSS**
